@@ -1,0 +1,86 @@
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1f293720;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4b5563;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #6b7280;
+}
+
+#file-tree-container {
+    scrollbar-width: thin;
+    scrollbar-color: #4b5563 #1f293720;
+}
+
+.tree-item {
+    display: flex;
+    align-items: center;
+    padding: 6px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    font-size: 0.875rem;
+}
+
+.tree-item:hover {
+    background-color: #374151;
+}
+
+.tree-item.active {
+    background-color: #1d4ed8;
+    color: white;
+    font-weight: 500;
+}
+
+.tree-item .lucide {
+    margin-right: 8px;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.tree-folder > .tree-item {
+    font-weight: 600;
+    color: #9ca3af;
+}
+
+.tree-folder > .tree-item:hover {
+    color: #e5e7eb;
+}
+
+.tree-folder > .tree-children {
+    padding-left: 20px;
+    border-left: 1px solid #374151;
+    margin-left: 16px;
+    margin-top: 4px;
+    display: none; /* Initially hidden */
+}
+
+.tree-folder.open > .tree-children {
+    display: block;
+}
+
+.tree-folder.open > .tree-item .folder-arrow {
+    transform: rotate(90deg);
+}
+
+.folder-arrow {
+    transition: transform 0.2s ease;
+}
+
+pre[class*="language-"] {
+    line-height: 1.5;
+    -webkit-hyphens: none;
+    -moz-hyphens: none;
+    -ms-hyphens: none;
+    hyphens: none;
+}
